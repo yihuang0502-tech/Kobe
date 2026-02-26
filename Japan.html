@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Japan Trip 2026 | 旅遊手冊</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Quicksand:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', 'Noto Sans TC', sans-serif;
+            background-color: #F9F8F6; /* 無印米白 */
+            color: #4A4A4A;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .muji-shadow { box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        .active-tab { color: #8C7851; border-top: 3px solid #8C7851; }
+        .hide-scroll::-webkit-scrollbar { display: none; }
+        .card-gradient { background: linear-gradient(135deg, #ffffff 0%, #fdfbf7 100%); }
+        input:focus, textarea:focus { outline: none; border-color: #8C7851; }
+        .checked-item { text-decoration: line-through; opacity: 0.5; }
+    </style>
+</head>
+<body class="pb-24">
+
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-stone-200 px-6 py-4 flex justify-between items-center">
+        <div>
+            <h1 class="text-xl font-bold tracking-tight text-stone-800">京阪神。淡路。高松</h1>
+            <p class="text-xs text-stone-500">2026.03.18 - 03.23</p>
+        </div>
+        <div class="text-stone-400"><i class="fa-solid fa-plane-departure"></i></div>
+    </header>
+
+    <main id="app-content" class="p-4 max-w-md mx-auto">
+        <section id="plan" class="space-y-6">
+            <div class="bg-amber-50 border border-amber-100 p-4 rounded-2xl mb-6 muji-shadow">
+                <h3 class="font-bold text-amber-800 mb-2"><i class="fa-solid fa-ticket mr-2"></i>航班資訊</h3>
+                <div class="flex justify-between text-sm">
+                    <span>去程 09:00 - 12:30</span>
+                    <span class="font-medium">JX306</span>
+                </div>
+                <div class="flex justify-between text-sm mt-1">
+                    <span>回程 13:20 - 15:40</span>
+                    <span class="font-medium">JX301</span>
+                </div>
+            </div>
+
+            <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px before:h-full before:w-0.5 before:bg-gradient-to-b before:from-stone-200 before:via-stone-200 before:to-transparent">
+                <div class="relative flex items-start group">
+                    <div class="absolute left-0 w-10 h-10 flex items-center justify-center bg-stone-800 text-white rounded-full border-4 border-white z-10 font-bold text-sm">1</div>
+                    <div class="ml-14 w-full">
+                        <div class="flex justify-between items-center mb-1">
+                            <h4 class="font-bold text-lg">3/18 (三) 抵達與溫泉街</h4>
+                        </div>
+                        <div class="bg-white p-4 rounded-2xl muji-shadow border border-stone-100 space-y-3">
+                            <p class="text-sm leading-relaxed">抵達 ➔ 有馬溫泉 ➔ 溫泉街散步、吃小吃 ➔ 泡湯</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="text-[10px] bg-stone-100 px-2 py-1 rounded">竹中肉店可樂餅</span>
+                                <span class="text-[10px] bg-stone-100 px-2 py-1 rounded">有馬十八番明石燒</span>
+                            </div>
+                            <div class="pt-2 border-t border-dashed flex items-center text-xs text-stone-500">
+                                <i class="fa-solid fa-bed mr-2"></i> 住宿：有馬御苑 (含晚餐)
+                            </div>
+                            <button onclick="window.open('https://www.google.com/maps/search/Arima+Onsen')" class="w-full py-2 bg-stone-100 rounded-lg text-xs font-medium hover:bg-stone-200 transition">開啟地圖導覽</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex items-start group">
+                    <div class="absolute left-0 w-10 h-10 flex items-center justify-center bg-stone-800 text-white rounded-full border-4 border-white z-10 font-bold text-sm">4</div>
+                    <div class="ml-14 w-full">
+                        <h4 class="font-bold text-lg mb-1">3/21 (六) 淡路島跳島</h4>
+                        <div class="bg-white p-4 rounded-2xl muji-shadow border border-stone-100 space-y-3">
+                            <div class="p-2 bg-orange-50 border border-orange-100 rounded-lg text-xs text-orange-700 font-bold">
+                                <i class="fa-solid fa-car mr-2"></i> 重點：樂多包車前往淡路島
+                            </div>
+                            <p class="text-sm">道の駅あわじ ➔ 幸福班戟 ➔ 漩渦之丘 ➔ 高松</p>
+                            <div class="pt-2 border-t border-dashed flex items-center text-xs text-stone-500">
+                                <i class="fa-solid fa-bed mr-2"></i> 住宿：高松 Comfort Hotel
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        <section id="guide" class="hidden space-y-6">
+            <div class="bg-white p-6 rounded-3xl muji-shadow border border-stone-100">
+                <h2 class="text-2xl font-serif italic mb-4">Discovery: Arima</h2>
+                <div class="prose prose-stone text-sm leading-loose">
+                    <p class="mb-4 text-stone-600">有馬溫泉是日本三大古湯之一。這裡的「金之湯」富含鐵質與鹽分，呈現紅褐色；而「銀之湯」則是透明的碳酸泉。漫步在古老的坡道間，建議空腹嘗試炭酸饅頭，那是利用當地的碳酸泉水製作的特產。</p>
+                    <div class="rounded-2xl overflow-hidden h-48 bg-stone-200 mb-4">
+                        <iframe width="100%" height="100%" frameborder="0" src="https://www.openstreetmap.org/export/embed.html?bbox=135.2415%2C34.7925%2C135.2533%2C34.8015&layer=mapnik"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="wallet" class="hidden space-y-6">
+            <div class="bg-stone-800 text-white p-6 rounded-3xl muji-shadow">
+                <div class="text-xs opacity-60 mb-1">匯率換算 (預設 0.21)</div>
+                <div class="flex items-end justify-between">
+                    <input id="calc-input" type="text" placeholder="輸入算式..." class="bg-transparent text-2xl font-light w-2/3 border-b border-stone-600 pb-1" oninput="calculateRate()">
+                    <div class="text-right">
+                        <div id="calc-result" class="text-xl font-bold text-amber-200">NT$ 0</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <div class="flex justify-between items-center">
+                    <h3 class="font-bold">開支紀錄</h3>
+                    <button onclick="toggleExpenseForm()" class="bg-stone-800 text-white w-8 h-8 rounded-full text-sm leading-none"><i class="fa-solid fa-plus"></i></button>
+                </div>
+                
+                <div id="expense-form" class="hidden bg-white p-4 rounded-2xl border border-stone-200 space-y-3">
+                    <input id="exp-name" type="text" placeholder="品項名稱" class="w-full p-2 bg-stone-50 rounded-lg text-sm">
+                    <input id="exp-amount" type="number" placeholder="日幣金額" class="w-full p-2 bg-stone-50 rounded-lg text-sm">
+                    <div class="flex items-center space-x-2">
+                        <label class="flex-1 cursor-pointer bg-stone-100 p-2 rounded-lg text-center text-xs text-stone-500">
+                            <i class="fa-solid fa-camera mr-1"></i> 上傳照片
+                            <input type="file" id="exp-img" accept="image/*" class="hidden" onchange="handleImage(this)">
+                        </label>
+                        <button onclick="saveExpense()" class="flex-1 bg-stone-800 text-white p-2 rounded-lg text-xs">儲存</button>
+                    </div>
+                    <canvas id="canvas" class="hidden"></canvas>
+                </div>
+
+                <div id="expense-list" class="space-y-3">
+                    </div>
+            </div>
+        </section>
+
+        <section id="lists" class="hidden space-y-6">
+            <div class="bg-white p-6 rounded-3xl muji-shadow border border-stone-100">
+                <h3 class="font-bold mb-4 flex items-center"><i class="fa-solid fa-baby mr-2 text-stone-400"></i> 行前必備清單</h3>
+                <div id="checklist" class="grid grid-cols-1 gap-3 max-h-[40vh] overflow-y-auto pr-2 hide-scroll">
+                    </div>
+            </div>
+
+            <div class="bg-stone-100 p-6 rounded-3xl">
+                <h3 class="font-bold mb-3 italic">Memo</h3>
+                <textarea id="memo-input" placeholder="輸入記事或網址..." class="w-full h-32 bg-transparent border-none text-sm resize-none" oninput="saveMemo()"></textarea>
+                <div id="memo-links" class="flex flex-wrap gap-2 mt-2"></div>
+            </div>
+        </section>
+
+        <section id="info" class="hidden space-y-4">
+            <div class="grid grid-cols-2 gap-4">
+                <a href="https://www.jma.go.jp/" target="_blank" class="bg-white p-4 rounded-2xl border border-stone-100 text-center muji-shadow">
+                    <i class="fa-solid fa-cloud-sun text-2xl text-blue-400 mb-2"></i>
+                    <div class="text-xs font-bold">日本氣象廳</div>
+                </a>
+                <a href="tel:110" class="bg-white p-4 rounded-2xl border border-stone-100 text-center muji-shadow text-red-500">
+                    <i class="fa-solid fa-phone-flip text-2xl mb-2"></i>
+                    <div class="text-xs font-bold">緊急 110</div>
+                </a>
+            </div>
+            <div class="bg-white p-6 rounded-3xl muji-shadow border border-stone-100">
+                <h3 class="font-bold mb-3 text-red-800 text-sm">⚠️ 注意事項</h3>
+                <ul class="text-xs space-y-2 text-stone-500 leading-relaxed">
+                    <li>• 禁止攜帶肉類製品（含泡麵肉塊）入境台灣。</li>
+                    <li>• 日本搭乘電扶梯：關西區域（神戶）通常站右側。</li>
+                    <li>• 日本室內全面禁菸，請至指定吸菸區。</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-stone-200 px-2 pb-6 pt-2 flex justify-around items-center z-50">
+        <button onclick="switchTab('plan', this)" class="flex flex-col items-center p-2 transition active-tab">
+            <i class="fa-solid fa-calendar-day text-lg"></i>
+            <span class="text-[10px] mt-1 font-medium">PLAN</span>
+        </button>
+        <button onclick="switchTab('guide', this)" class="flex flex-col items-center p-2 transition text-stone-400">
+            <i class="fa-solid fa-map-location-dot text-lg"></i>
+            <span class="text-[10px] mt-1 font-medium">GUIDE</span>
+        </button>
+        <button onclick="switchTab('wallet', this)" class="flex flex-col items-center p-2 transition text-stone-400">
+            <i class="fa-solid fa-yen-sign text-lg"></i>
+            <span class="text-[10px] mt-1 font-medium">WALLET</span>
+        </button>
+        <button onclick="switchTab('lists', this)" class="flex flex-col items-center p-2 transition text-stone-400">
+            <i class="fa-solid fa-list-check text-lg"></i>
+            <span class="text-[10px] mt-1 font-medium">LISTS</span>
+        </button>
+        <button onclick="switchTab('info', this)" class="flex flex-col items-center p-2 transition text-stone-400">
+            <i class="fa-solid fa-circle-info text-lg"></i>
+            <span class="text-[10px] mt-1 font-medium">INFO</span>
+        </button>
+    </nav>
+
+    <script>
+        // --- Tab Switching ---
+        function switchTab(tabId, el) {
+            document.querySelectorAll('main > section').forEach(s => s.classList.add('hidden'));
+            document.getElementById(tabId).classList.remove('hidden');
+            document.querySelectorAll('nav button').forEach(b => b.classList.remove('active-tab', 'text-stone-400'));
+            document.querySelectorAll('nav button').forEach(b => b.classList.add('text-stone-400'));
+            el.classList.add('active-tab');
+            el.classList.remove('text-stone-400');
+            window.scrollTo(0, 0);
+        }
+
+        // --- Wallet Logic ---
+        const RATE = 0.21;
+        let expenses = JSON.parse(localStorage.getItem('trip_expenses') || '[]');
+        let currentImgBase64 = "";
+
+        function calculateRate() {
+            const input = document.getElementById('calc-input').value;
+            const resultEl = document.getElementById('calc-result');
+            try {
+                // 安全評估簡單算式
+                const evaled = eval(input.replace(/[^-()\d/*+.]/g, ''));
+                if(evaled) {
+                    resultEl.innerText = `NT$ ${Math.round(evaled * RATE).toLocaleString()}`;
+                }
+            } catch (e) { /* ignore */ }
+        }
+
+        function toggleExpenseForm() {
+            const f = document.getElementById('expense-form');
+            f.classList.toggle('hidden');
+        }
+
+        function handleImage(input) {
+            const file = input.files[0];
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.getElementById('canvas');
+                    const ctx = canvas.getContext('2d');
+                    const maxW = 300;
+                    const scale = maxW / img.width;
+                    canvas.width = maxW;
+                    canvas.height = img.height * scale;
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    currentImgBase64 = canvas.toDataURL('image/jpeg', 0.7);
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function saveExpense() {
+            const name = document.getElementById('exp-name').value;
+            const amount = document.getElementById('exp-amount').value;
+            if(!name || !amount) return;
+
+            const entry = { id: Date.now(), name, amount, img: currentImgBase64 };
+            expenses.unshift(entry);
+            localStorage.setItem('trip_expenses', JSON.stringify(expenses));
+            renderExpenses();
+            
+            // Reset
+            document.getElementById('exp-name').value = "";
+            document.getElementById('exp-amount').value = "";
+            currentImgBase64 = "";
+            toggleExpenseForm();
+        }
+
+        function renderExpenses() {
+            const list = document.getElementById('expense-list');
+            list.innerHTML = expenses.map(e => `
+                <div class="bg-white p-3 rounded-xl border border-stone-100 flex items-center justify-between muji-shadow">
+                    <div class="flex items-center space-x-3">
+                        ${e.img ? `<img src="${e.img}" class="w-12 h-12 rounded-lg object-cover">` : `<div class="w-12 h-12 bg-stone-100 rounded-lg flex items-center justify-center text-stone-300"><i class="fa-solid fa-utensils"></i></div>`}
+                        <div>
+                            <div class="text-sm font-bold">${e.name}</div>
+                            <div class="text-[10px] text-stone-400">¥${e.amount} ≈ NT$${Math.round(e.amount * RATE)}</div>
+                        </div>
+                    </div>
+                    <button onclick="deleteExpense(${e.id})" class="text-stone-300 px-2"><i class="fa-solid fa-trash-can text-xs"></i></button>
+                </div>
+            `).join('');
+        }
+
+        function deleteExpense(id) {
+            expenses = expenses.filter(e => e.id !== id);
+            localStorage.setItem('trip_expenses', JSON.stringify(expenses));
+            renderExpenses();
+        }
+
+        // --- Checklist Logic ---
+        const initialItems = ["奶粉(2罐)", "奶瓶(5瓶)", "洗奶瓶劑", "奶瓶刷", "消毒鍋", "奶粉分裝盒", "溫奶器", "包屁衣(5)", "防踢被(2)", "寶寶乳液", "屁屁膏", "感冒備藥", "耳溫槍", "濕紙巾", "尿布", "背巾"];
+        let checkData = JSON.parse(localStorage.getItem('trip_checklist')) || initialItems.map(name => ({name, checked: false}));
+
+        function renderChecklist() {
+            const container = document.getElementById('checklist');
+            container.innerHTML = checkData.map((item, idx) => `
+                <label class="flex items-center space-x-3 p-3 bg-stone-50 rounded-xl cursor-pointer">
+                    <input type="checkbox" class="w-4 h-4 accent-stone-700" ${item.checked ? 'checked' : ''} onchange="toggleCheck(${idx})">
+                    <span class="text-sm ${item.checked ? 'checked-item' : ''}">${item.name}</span>
+                </label>
+            `).join('');
+        }
+
+        function toggleCheck(idx) {
+            checkData[idx].checked = !checkData[idx].checked;
+            localStorage.setItem('trip_checklist', JSON.stringify(checkData));
+            renderChecklist();
+        }
+
+        // --- Memo Logic ---
+        function saveMemo() {
+            const val = document.getElementById('memo-input').value;
+            localStorage.setItem('trip_memo', val);
+            detectLinks(val);
+        }
+
+        function detectLinks(text) {
+            const urlRegex = /(https?:\/\/[^\s]+)/g;
+            const links = text.match(urlRegex) || [];
+            const container = document.getElementById('memo-links');
+            container.innerHTML = links.map(link => `
+                <a href="${link}" target="_blank" class="bg-amber-100 text-amber-900 text-[10px] px-3 py-1 rounded-full border border-amber-200"><i class="fa-solid fa-link mr-1"></i>跳轉連結</a>
+            `).join('');
+        }
+
+        // Initial Load
+        window.onload = () => {
+            renderExpenses();
+            renderChecklist();
+            const savedMemo = localStorage.getItem('trip_memo') || "";
+            document.getElementById('memo-input').value = savedMemo;
+            detectLinks(savedMemo);
+        };
+    </script>
+</body>
+</html>
